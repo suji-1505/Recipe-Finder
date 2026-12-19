@@ -51,5 +51,15 @@ recipe-finder-app/
     │   └── useRecipes.js
     └── components/
         ├── RecipeCard.jsx
+        
         └── RecipeModal.jsx
 ```
+## Live Demo
+
+Try the deployed Recipe Finder App here:
+
+https://recipe-finder-acs5.vercel.app/
+
+Try the deployed Recipe Finder App here:
+
+https://recipe-finder-acs5.vercel.app/

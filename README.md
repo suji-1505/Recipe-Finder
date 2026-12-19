@@ -58,8 +58,5 @@ recipe-finder-app/
 
 Try the deployed Recipe Finder App here:
 
-https://recipe-finder-acs5.vercel.app/
-
-Try the deployed Recipe Finder App here:
 
 https://recipe-finder-acs5.vercel.app/
